@@ -474,9 +474,10 @@ wordcount:
   total_wordcount: true
 
 # Busuanzi count for PV / UV in site
+# site_uv (Unique Visitors) / site_pv (Page Views) disabled 2026-12-23: removed from homepage webinfo card
 busuanzi:
-  site_uv: true
-  site_pv: true
+  site_uv: false
+  site_pv: false
   page_pv: true
 
 # --------------------------------------
